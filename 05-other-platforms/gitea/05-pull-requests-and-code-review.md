@@ -160,11 +160,9 @@ if user == nil {
     return ErrNotFound
 }
 ```
-````
 
 See the [error handling docs](https://docs.example.com/errors) for the pattern we use.
-
-`````
+````
 
 ### Suggestions
 
@@ -178,9 +176,8 @@ func validateUser(user *User) error {
     }
     return nil
 }
-`````
-
-`````
+```
+````
 
 The suggestion appears as a diff in the review comment. The PR author sees an **Apply suggestion** button that commits the change directly.
 
@@ -405,7 +402,7 @@ Auto-merge enables a PR to be merged automatically as soon as all required condi
 
 The PR now shows an "Auto-merge enabled" indicator. When the last required condition is satisfied, Gitea merges the PR automatically.
 
-**Use case**: You have submitted a PR, it has been approved, and you are waiting for CI to finish. Enable auto-merge and go do something else. When CI passes, the PR merges without you needing to return.
+**Use case**: You have submitted a PR, it has been approved and you are waiting for CI to finish. Enable auto-merge and go do something else. When CI passes, the PR merges without you needing to return.
 
 ---
 
@@ -494,7 +491,7 @@ I suggest updating this to:
 # Contributing Guide
 Welcome contributors! Please read this first.
 ```
-`````
+````
 
 5. Submit the comment
 
@@ -541,11 +538,11 @@ A PR that changes the authentication system, adds a new UI component and fixes t
 
 **Ignoring review feedback**
 
-When a reviewer requests changes, address each comment explicitly. Either make the change, explain why you disagree (and come to consensus), or mark the discussion as won't fix with a reason. Do not close comments without engaging with them.
+When a reviewer requests changes, address each comment explicitly. Either make the change, explain why you disagree (and come to consensus) or mark the discussion as won't fix with a reason. Do not close comments without engaging with them.
 
 **Forgetting to delete the source branch after merging**
 
-Merged branches pile up. Enable the "delete branch after merge" option when completing a PR, or manually delete merged branches regularly.
+Merged branches pile up. Enable the "delete branch after merge" option when completing a PR or manually delete merged branches regularly.
 
 ---
 

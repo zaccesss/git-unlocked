@@ -14,7 +14,6 @@ GitOps is a way of managing infrastructure and deployments using Git as the sing
 - [Push-based vs pull-based GitOps](#push-based-vs-pull-based-gitops)
 - [GitOps with Kubernetes](#gitops-with-kubernetes)
 - [GitOps tools](#gitops-tools)
-- [GitOps workflow in practice](#gitops-workflow-in-practice)
 - [GitOps for infrastructure with Terraform](#gitops-for-infrastructure-with-terraform)
 - [GitHub Actions as a GitOps tool](#github-actions-as-a-gitops-tool)
 - [GitLab CI/CD as a GitOps tool](#gitlab-cicd-as-a-gitops-tool)

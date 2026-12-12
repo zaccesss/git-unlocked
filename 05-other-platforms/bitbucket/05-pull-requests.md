@@ -191,12 +191,10 @@ function greet(name) {
   return `Hello, ${name}`;
 }
 ```
-````
 
 - List item one
 - List item two
-
-```
+````
 
 ### Resolving comment threads
 
@@ -371,10 +369,8 @@ A PR template is a pre-filled description that appears when a new pull request i
 Create a file at this exact path in your repository:
 
 ```
-
 .bitbucket/pull-request-description-template.md
-
-````
+```
 
 Example template:
 
@@ -401,7 +397,7 @@ Example template:
 ## Screenshots (if relevant)
 
 <!-- Attach before/after screenshots for UI changes -->
-````
+```
 
 ### Template best practices
 
@@ -421,7 +417,7 @@ Bitbucket supports only one PR template per repository. For teams that work on d
 
 ## Linking pull requests to Jira issues
 
-The Jira integration is one of Bitbucket's strongest features, and pull requests are central to it.
+The Jira integration is one of Bitbucket's strongest features. Pull requests are central to it.
 
 ### Automatic linking via branch name
 
@@ -649,7 +645,7 @@ An empty or one-line PR description saves the author seconds but costs reviewers
 
 **Submitting a PR without checking if the tests pass first**
 
-Push your branch, wait for the Bitbucket Pipeline to run, and check the result before asking colleagues to review. Asking for a code review on code that does not pass its own tests wastes everyone's time.
+Push your branch, wait for the Bitbucket Pipeline to run and check the result before asking colleagues to review. Asking for a code review on code that does not pass its own tests wastes everyone's time.
 
 **Approving a PR without reading the diff**
 
@@ -669,7 +665,7 @@ If your team has configured required approvals, the merge button is blocked unti
 
 **Leaving the source branch after merging**
 
-Enable **Close source branch** when merging, or manually delete the source branch afterwards. Stale merged branches accumulate and make the branch list messy. A branch that has been merged serves no ongoing purpose.
+Enable **Close source branch** when merging or manually delete the source branch afterwards. Stale merged branches accumulate and make the branch list messy. A branch that has been merged serves no ongoing purpose.
 
 ---
 

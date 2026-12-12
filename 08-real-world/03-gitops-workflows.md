@@ -18,7 +18,7 @@
 - [Try it yourself](#try-it-yourself)
 - [Common mistakes](#common-mistakes)
 - [Summary](#summary)
-- [Sources](#sources)
+- [Sources and Further Reading](#sources-and-further-reading)
 
 ---
 

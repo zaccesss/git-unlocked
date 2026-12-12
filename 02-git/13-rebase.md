@@ -383,7 +383,9 @@ If a commit's changes are no longer relevant after the rebase (for example, the 
 git rebase --skip
 ```
 
-**Abort the rebase entirely:**
+### Aborting a rebase
+
+To stop and undo the whole rebase:
 
 ```bash
 git rebase --abort

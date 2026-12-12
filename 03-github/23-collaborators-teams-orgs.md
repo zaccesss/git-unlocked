@@ -25,7 +25,7 @@ When you are working with other people on GitHub, you need to understand three l
 - [Nested teams](#nested-teams)
 - [CODEOWNERS](#codeowners)
 - [Organisation-level settings](#organisation-level-settings)
-- [Organisation-level Actions policies](#organisation-level-actions-policies)
+- [Organisation-level Actions settings](#organisation-level-actions-settings)
 - [Verified and approved domains](#verified-and-approved-domains)
 - [Audit log](#audit-log)
 - [GitHub Enterprise managed users](#github-enterprise-managed-users)

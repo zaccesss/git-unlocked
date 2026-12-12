@@ -16,7 +16,7 @@ Neovim is a terminal-based editor that extends Vim with a Lua scripting API, bui
 6. [gitsigns.nvim](#6-gitsignsnvim)
 7. [neogit](#7-neogit)
 8. [diffview.nvim](#8-diffviewnvim)
-9. [lazygit.nvim](#9-lazygitsnvim)
+9. [lazygit.nvim](#9-lazygitnvim)
 10. [A recommended Git configuration](#10-a-recommended-git-configuration)
 11. [Daily Git workflow in Neovim](#11-daily-git-workflow-in-neovim)
 12. [The integrated terminal for Git](#12-the-integrated-terminal-for-git)

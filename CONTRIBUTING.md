@@ -11,7 +11,7 @@ Please read this guide carefully before opening a pull request.
 - [Code of Conduct](#code-of-conduct)
 - [What you can contribute](#what-you-can-contribute)
 - [Before you start](#before-you-start)
-- [How to contribute - step by step](#how-to-contribute--step-by-step)
+- [How to contribute - step by step](#how-to-contribute---step-by-step)
 - [Writing style guide](#writing-style-guide)
 - [File and folder naming](#file-and-folder-naming)
 - [Commit message format](#commit-message-format)

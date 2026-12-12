@@ -21,7 +21,6 @@ If you are choosing between them, migrating from one to the other or working in 
 - [Self-hosting comparison](#self-hosting-comparison)
 - [Community and ecosystem](#community-and-ecosystem)
 - [Platform availability](#platform-availability)
-- [Performance and reliability](#performance-and-reliability)
 - [Who should choose GitLab](#who-should-choose-gitlab)
 - [Who should choose GitHub](#who-should-choose-github)
 - [Using both together](#using-both-together)
