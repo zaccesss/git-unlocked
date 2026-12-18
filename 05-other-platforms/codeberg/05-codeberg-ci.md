@@ -115,7 +115,7 @@ This single-step pipeline runs on every push, using the Python 3.12 Docker image
 ```yaml
 # Pipeline-level settings
 when:
-  branch: main          # only run on main branch (overrideable per step)
+  branch: main          # only run on main branch (overridable per step)
 
 variables:
   - &python_image python:3.12
