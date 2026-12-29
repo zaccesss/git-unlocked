@@ -36,6 +36,7 @@ PATCH - typo fixes, small corrections, link updates
 
 - The Gitea and Bitbucket pull request lessons had mismatched code fences, so later sections showed as one long code block. Every section now shows as normal text with its examples
 - The contents lists in ten lessons and the contributing guide pointed at headings that had been renamed or removed. Every entry now leads to its section
+- The Helix lesson links to an archived copy of an article that is no longer online
 
 ## [1.4.0] - 2026-11-03
 

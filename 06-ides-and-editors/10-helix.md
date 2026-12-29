@@ -412,7 +412,7 @@ Helix is a terminal modal editor that ships built-in gutter diff indicators, a b
 - [Helix documentation](https://docs.helix-editor.com)
 - [Helix editor source repository](https://github.com/helix-editor/helix)
 - [Helix, tmux and lazygit - DEV Community](https://dev.to/rajasegar/helix-tmux-and-lazygit-7nj)
-- [Turning Helix into an IDE with WezTerm](https://quantonganh.com/2023/08/19/turn-helix-into-ide.md)
+- [Turning Helix into an IDE with WezTerm (archived copy)](https://web.archive.org/web/20260420151932/https://quantonganh.com/2023/08/19/turn-helix-into-ide/)
 - [Helix plugin system discussion](https://github.com/helix-editor/helix/discussions/14457)
 - [lazygit repository](https://github.com/jesseduffield/lazygit)
 - [Helix future directions discussion](https://github.com/helix-editor/helix/discussions/14457)

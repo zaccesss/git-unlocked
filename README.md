@@ -32,42 +32,7 @@ Want to make your first open source contribution right now? Go to [11-first-cont
 
 ## How the course fits together
 
-```mermaid
-flowchart LR
-    subgraph START["Start here"]
-        W["00 welcome<br/>what the course is"] --> I["01 introduction<br/>concepts and setup"]
-    end
-    subgraph CORE["Git itself"]
-        G["02 git<br/>from git init to internals"]
-    end
-    subgraph PLATFORMS["Pick a platform"]
-        GH["03 github"]
-        GL["04 gitlab"]
-        OP["05 other platforms<br/>Bitbucket, Azure DevOps,<br/>Gitea, Forgejo, Codeberg"]
-    end
-    subgraph TOOLS["Daily tools"]
-        ED["06 ides and editors"]
-        TM["07 terminal"]
-    end
-    subgraph PRACTICE["Put it to work"]
-        RW["08 real world<br/>open source, GitOps, monorepos"]
-        FC["11 first contribution<br/>a real pull request in ten minutes"]
-    end
-    subgraph LOOKUP["Keep open"]
-        RF["09 reference<br/>cheatsheet, glossary, common mistakes"]
-        RS["10 resources<br/>books, videos, tools, communities"]
-    end
-    I --> G
-    G --> GH
-    G --> GL
-    G --> OP
-    GH --> ED
-    GL --> ED
-    OP --> ED
-    ED --> TM --> RW --> FC
-    G -. "look things up" .-> RF
-    RW -. "go further" .-> RS
-```
+Start with the welcome and the introduction, then learn Git itself in section 02. After that pick the platform you use: GitHub, GitLab or one of the others. The editor and terminal sections cover the tools you will have open every day. Real world and first contribution are where you put it all to work.
 
 Read the sections in order for the full course. If Git itself is already familiar, jump straight to a platform. The reference and resources sections are for looking things up at any point.
 
